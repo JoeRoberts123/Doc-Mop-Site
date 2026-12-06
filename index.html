@@ -26,10 +26,10 @@
     .topbar {
       background: #ffffff;
       border-bottom: 1px solid var(--border);
-      padding: 16px 24px;
+      padding: 14px 24px;
     }
     .topbar-inner {
-      max-width: 920px;
+      max-width: 960px;
       margin: 0 auto;
       display: flex;
       align-items: center;
@@ -37,8 +37,8 @@
       gap: 16px;
       flex-wrap: wrap;
     }
-    .brand-logo {
-      height: 54px;
+    .header-logo {
+      height: 52px;
       width: auto;
       display: block;
     }
@@ -47,14 +47,14 @@
       background: var(--sky);
       color: var(--navy);
       border: 1px solid var(--border);
-      padding: 8px 14px;
+      padding: 8px 16px;
       border-radius: 999px;
       text-decoration: none;
       font-weight: bold;
       font-size: 14px;
     }
     .container {
-      max-width: 920px;
+      max-width: 960px;
       margin: 0 auto;
       padding: 36px 24px 40px;
     }
@@ -62,33 +62,21 @@
       background: #ffffff;
       border: 1px solid var(--border);
       border-radius: 16px;
-      padding: 32px;
+      padding: 36px;
       display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 28px;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 32px;
       align-items: center;
       box-shadow: 0 6px 20px rgba(12, 59, 120, 0.05);
     }
-    .eyebrow {
-      display: inline-block;
-      background: var(--sky);
-      color: var(--blue);
-      font-weight: bold;
-      font-size: 12px;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      padding: 6px 12px;
-      border-radius: 999px;
-      margin-bottom: 12px;
-    }
     h1 {
-      margin: 0 0 12px;
+      margin: 0 0 14px;
       font-size: 32px;
-      line-height: 1.2;
+      line-height: 1.25;
       color: var(--navy);
     }
     .hero p {
-      margin: 0 0 20px;
+      margin: 0 0 24px;
       color: var(--muted);
       font-size: 16px;
     }
@@ -98,34 +86,30 @@
       color: #ffffff;
       text-decoration: none;
       font-weight: bold;
-      padding: 12px 20px;
+      padding: 12px 22px;
       border-radius: 10px;
     }
-    .mascot-box {
-      background: #ffffff;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 12px;
+    .hero-graphic {
       text-align: center;
     }
-    .mascot-box img {
+    .hero-graphic img {
       max-width: 100%;
+      max-height: 360px;
       height: auto;
-      border-radius: 8px;
       display: block;
       margin: 0 auto;
     }
     .features {
-      margin-top: 28px;
+      margin-top: 32px;
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
+      gap: 20px;
     }
     .card {
       background: #ffffff;
       border: 1px solid var(--border);
       border-radius: 14px;
-      padding: 20px;
+      padding: 22px;
     }
     .card h2 {
       margin: 0 0 8px;
@@ -139,7 +123,7 @@
     }
     .site-footer {
       margin-top: 40px;
-      padding-top: 20px;
+      padding-top: 24px;
       border-top: 1px solid var(--border);
       text-align: center;
     }
@@ -147,8 +131,7 @@
       max-width: 100%;
       height: auto;
       display: block;
-      margin: 0 auto 16px;
-      border-radius: 8px;
+      margin: 0 auto 18px;
     }
     .site-footer p {
       margin: 0;
@@ -174,7 +157,7 @@
 <body>
   <header class="topbar">
     <div class="topbar-inner">
-      <img src="IMG_0594.png" alt="The Doc Mop Co. logo" class="brand-logo" />
+      <img src="doc mop horizontal header.png" alt="The Doc Mop Co." class="header-logo" />
       <a href="mailto:joe@thedocmopco.com" class="contact-pill">joe@thedocmopco.com</a>
     </div>
   </header>
@@ -182,7 +165,6 @@
   <main class="container">
     <section class="hero">
       <div>
-        <span class="eyebrow">Cleaning Documents | Making Customs Better</span>
         <h1>Messy trade paperwork, mopped up.</h1>
         <p>
           The Doc Mop Co. helps clean up, organize, and consolidate trade compliance paperwork—so
@@ -191,11 +173,8 @@
         </p>
         <a href="mailto:joe@thedocmopco.com" class="btn">Get in Touch with Joe</a>
       </div>
-      <div class="mascot-box">
-        <img
-          src="IMG_0390.png"
-          alt="The Doc Mop Co. mascot mopping up trade and customs documents"
-        />
+      <div class="hero-graphic">
+        <img src="doc mop bucket and puddle.png" alt="The Doc Mop Co. Mascot" />
       </div>
     </section>
 
@@ -215,11 +194,7 @@
     </section>
 
     <footer class="site-footer">
-      <img
-        src="Screenshot 2026-12-05 222737.png"
-        alt="The Doc Mop Co. footer banner"
-        class="footer-banner"
-      />
+      <img src="doc mop sweep.png" alt="The Doc Mop Co. Cleaning Trade Documents" class="footer-banner" />
       <p>The Doc Mop Co. &bull; <a href="mailto:joe@thedocmopco.com">joe@thedocmopco.com</a></p>
     </footer>
   </main>
