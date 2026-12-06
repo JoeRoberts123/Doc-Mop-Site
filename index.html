@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Doc Mop Co. | Cleaning Documents | Making Customs Better</title>
+  <title>The Doc Mop Co. | Built for Entry Writers, By an Entry Writer</title>
   <style>
     :root {
       --navy: #0c3b78;
@@ -26,37 +26,41 @@
     .topbar {
       background: #ffffff;
       border-bottom: 1px solid var(--border);
-      padding: 14px 24px;
+      padding: 16px 24px;
     }
     .topbar-inner {
       max-width: 960px;
       margin: 0 auto;
       display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      flex-wrap: wrap;
+      flex-direction: column;
+      gap: 10px;
     }
     .header-logo {
-      height: 52px;
-      width: auto;
+      width: 100%;
+      max-height: 110px;
+      object-fit: contain;
+      object-position: left center;
       display: block;
+    }
+    .topbar-meta {
+      display: flex;
+      justify-content: flex-end;
     }
     .contact-pill {
       display: inline-block;
       background: var(--sky);
       color: var(--navy);
       border: 1px solid var(--border);
-      padding: 8px 16px;
+      padding: 6px 14px;
       border-radius: 999px;
       text-decoration: none;
       font-weight: bold;
-      font-size: 14px;
+      font-size: 13px;
     }
     .container {
       max-width: 960px;
       margin: 0 auto;
-      padding: 36px 24px 40px;
+      padding: 32px 24px 40px;
     }
     .hero {
       background: #ffffff;
@@ -64,21 +68,33 @@
       border-radius: 16px;
       padding: 36px;
       display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
+      grid-template-columns: 1.15fr 0.85fr;
       gap: 32px;
       align-items: center;
       box-shadow: 0 6px 20px rgba(12, 59, 120, 0.05);
     }
+    .eyebrow {
+      display: inline-block;
+      background: var(--sky);
+      color: var(--blue);
+      font-weight: bold;
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
     h1 {
       margin: 0 0 14px;
-      font-size: 32px;
+      font-size: 30px;
       line-height: 1.25;
       color: var(--navy);
     }
     .hero p {
       margin: 0 0 24px;
       color: var(--muted);
-      font-size: 16px;
+      font-size: 15px;
     }
     .btn {
       display: inline-block;
@@ -94,13 +110,27 @@
     }
     .hero-graphic img {
       max-width: 100%;
-      max-height: 360px;
+      max-height: 340px;
       height: auto;
       display: block;
       margin: 0 auto;
     }
+    .features-header {
+      margin-top: 40px;
+      text-align: center;
+    }
+    .features-header h2 {
+      font-size: 24px;
+      color: var(--navy);
+      margin: 0 0 8px;
+    }
+    .features-header p {
+      color: var(--muted);
+      font-size: 15px;
+      margin: 0;
+    }
     .features {
-      margin-top: 32px;
+      margin-top: 24px;
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 20px;
@@ -111,18 +141,19 @@
       border-radius: 14px;
       padding: 22px;
     }
-    .card h2 {
-      margin: 0 0 8px;
-      font-size: 18px;
+    .card h3 {
+      margin: 0 0 10px;
+      font-size: 17px;
       color: var(--navy);
     }
     .card p {
       margin: 0;
       color: var(--muted);
       font-size: 14px;
+      line-height: 1.55;
     }
     .site-footer {
-      margin-top: 40px;
+      margin-top: 48px;
       padding-top: 24px;
       border-top: 1px solid var(--border);
       text-align: center;
@@ -143,7 +174,12 @@
       font-weight: bold;
       text-decoration: none;
     }
-    @media (max-width: 760px) {
+    @media (max-width: 840px) {
+      .features {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    @media (max-width: 600px) {
       .hero {
         grid-template-columns: 1fr;
         padding: 24px;
@@ -158,18 +194,20 @@
   <header class="topbar">
     <div class="topbar-inner">
       <img src="doc mop horizontal header.png" alt="The Doc Mop Co." class="header-logo" />
-      <a href="mailto:joe@thedocmopco.com" class="contact-pill">joe@thedocmopco.com</a>
+      <div class="topbar-meta">
+        <a href="mailto:joe@thedocmopco.com" class="contact-pill">joe@thedocmopco.com</a>
+      </div>
     </div>
   </header>
 
   <main class="container">
     <section class="hero">
       <div>
-        <h1>Messy trade paperwork, mopped up.</h1>
+        <span class="eyebrow">By an Entry Writer &bull; For Entry Writers</span>
+        <h1>Turn 55-Page Messy Packets into Clean Keying Sheets.</h1>
         <p>
-          The Doc Mop Co. helps clean up, organize, and consolidate trade compliance paperwork—so
-          commercial invoices, packing lists, customs records, and entry details are easier to work
-          with.
+          The Doc Mop Co. trims bloated document packets down to what matters, cleans up messy scan pages,
+          consolidates line items, and surfaces PGA &amp; FDA data—so your keyers spend time filing, not hunting.
         </p>
         <a href="mailto:joe@thedocmopco.com" class="btn">Get in Touch with Joe</a>
       </div>
@@ -178,18 +216,40 @@
       </div>
     </section>
 
+    <div class="features-header">
+      <h2>Built to Stop Keying Headaches</h2>
+      <p>Here’s how Doc Mop transforms messy commercial paperwork before it hits your desk:</p>
+    </div>
+
     <section class="features">
       <div class="card">
-        <h2>Document Cleanup</h2>
-        <p>Turn scattered, inconsistent shipment files into clean, structured information.</p>
+        <h3>HTS &amp; Commodity Sorting</h3>
+        <p>Sorts invoice lines by HTS code so keyers aren't jumping across chapter books. Reduces eye strain, speeds up entry, and cuts manual lookup errors.</p>
       </div>
+
       <div class="card">
-        <h2>Customs &amp; Compliance</h2>
-        <p>Built around practical workflows for commercial invoices, packing lists, and entry data.</p>
+        <h3>Smart Line Consolidation</h3>
+        <p>Consolidates identical invoice lines automatically when matching manufacturer, origin, HS code, product code, and unit of measure requirements align.</p>
       </div>
+
       <div class="card">
-        <h2>Direct Support</h2>
-        <p>Straightforward help and workflow setup directly through Joe at The Doc Mop Co.</p>
+        <h3>PGA &amp; FDA Info Surfacing</h3>
+        <p>No more matching PNC info on page 4 to a table on page 18. Automatically surfaces required food, medical device, and cosmetic data for instant review.</p>
+      </div>
+
+      <div class="card">
+        <h3>Deep Line Error Flagging</h3>
+        <p>Catches missing PNCs, invalid HTS codes, incorrect UOMs, or missing digits on Line 60 of 100 <i>before</i> a keyer spends an hour working an entry only to shelf it.</p>
+      </div>
+
+      <div class="card">
+        <h3>Document Trim &amp; Deskew</h3>
+        <p>Takes a 55-page packet, trims out noise down to the essential 5–15 pages, auto-deskews rotated scans, and passes clean OCR straight into your staging matrix.</p>
+      </div>
+
+      <div class="card">
+        <h3>Client Outreach Support</h3>
+        <p>Optionally flags missing document requirements early and automates outreach to your clients or shippers to request corrected paperwork before filing.</p>
       </div>
     </section>
 
