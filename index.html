@@ -72,7 +72,7 @@
       border-radius: 999px;
       padding: 4px;
       gap: 4px;
-      box-shadow: 0 2px 8px rgba(12, 59, 120, 0.04);
+      box-shadow: 0 2px 8px rgba(29, 111, 216, 0.08);
     }
     .tab-btn {
       appearance: none;
@@ -88,7 +88,7 @@
       transition: background 0.15s ease, color 0.15s ease;
     }
     .tab-btn[aria-selected="true"] {
-      background: var(--navy);
+      background: var(--blue);
       color: #ffffff;
     }
     .tab-panel[hidden] {
@@ -124,12 +124,9 @@
       color: var(--navy);
     }
     .hero p {
-      margin: 0 0 14px;
+      margin: 0 0 24px;
       color: var(--muted);
       font-size: 15px;
-    }
-    .hero p:last-of-type {
-      margin-bottom: 24px;
     }
     .btn {
       display: inline-block;
@@ -240,7 +237,7 @@
     <div class="audience-switcher">
       <div class="tab-group" role="tablist" aria-label="Who Doc Mop Helps">
         <button type="button" role="tab" id="tab-brokers" class="tab-btn" aria-selected="true" aria-controls="panel-brokers">
-          Customs Brokers
+          Brokers and Entry Writers
         </button>
         <button type="button" role="tab" id="tab-importers" class="tab-btn" aria-selected="false" aria-controls="panel-importers">
           Importers
@@ -248,19 +245,16 @@
       </div>
     </div>
 
-    <!-- CUSTOMS BROKERS VIEW -->
+    <!-- BROKERS AND ENTRY WRITERS VIEW -->
     <div id="panel-brokers" class="tab-panel" role="tabpanel" aria-labelledby="tab-brokers">
       <section class="hero">
         <div>
           <span class="eyebrow">Built for Boutique Customs Brokers &amp; Entry Writers</span>
           <h1>Cleaner Trade Paperwork for Faster Entry Prep.</h1>
           <p>
-            The Doc Mop Co. cleans up messy, poorly formatted customs paperwork and transforms bulky
-            shipment packets into organized, ready-to-process entry sheets.
-          </p>
-          <p>
-            Acting as a dedicated document prep desk, we clean, normalize, and format rough commercial
-            invoices, line items, and supporting sheets so your entry writers spend less time re-keying and fixing layout headaches.
+            The Doc Mop Co. acts as a document prep service desk that cleans up messy, poorly formatted
+            customs paperwork and transforms bulky long-form shipment packets into clean, organized, and
+            ready-to-process entry paperwork.
           </p>
           <a href="mailto:joe@thedocmopco.com" class="btn">Get in Touch Today</a>
         </div>
@@ -302,42 +296,38 @@
       <section class="hero">
         <div>
           <span class="eyebrow">Pre-Broker Packet Cleanup for Importers</span>
-          <h1>Cleaner Invoices Before They Hit Your Broker.</h1>
+          <h1>Cleaner Paperwork Before It Reaches Your Broker.</h1>
           <p>
-            The Doc Mop Co. works as a hands-on document prep desk that cleans, standardizes, and formats
-            messy supplier paperwork into organized, entry-ready sheets before filing begins.
-          </p>
-          <p>
-            Catch missing weights, unit mismatches, and incomplete product or origin details early so your
-            broker gets clean data the first time—reducing back-and-forth delays and avoidable holds.
+            The Doc Mop Co. works as a hands-on document prep desk that cleans, formats, and prepares
+            messy shipment paperwork—including HTS prep, quantities, units, origin, and product details—before
+            broker handoff so your entry starts with cleaner data.
           </p>
           <a href="mailto:joe@thedocmopco.com" class="btn">Get in Touch Today</a>
         </div>
         <div class="hero-graphic">
-          <!-- TODO: Replace "importer-hero.png" below with your exact importer hero image filename in the repo -->
-          <img src="importer-hero.png" alt="The Doc Mop Co. Importer Prep Desk" />
+          <img src="importer tab hero logo.png" alt="The Doc Mop Co. Importer Prep Desk" />
         </div>
       </section>
 
       <div class="features-header">
         <h2>How Doc Mop Helps Importers</h2>
-        <p>Cleaner supplier paperwork before it reaches the customs entry desk.</p>
+        <p>Cleaner shipment paperwork before it reaches the customs entry desk.</p>
       </div>
 
       <section class="features">
         <div class="card">
-          <h3>Supplier Invoice Cleanup</h3>
-          <p>Turns inconsistent supplier invoices, packing lists, and multi-page packets into structured, easy-to-review shipment sheets.</p>
+          <h3>Supplier Packet &amp; Line Cleanup</h3>
+          <p>Turns messy supplier invoices, packing lists, and multi-page packets into structured, easy-to-review shipment lines.</p>
         </div>
 
         <div class="card">
-          <h3>Line Consolidation &amp; Formatting</h3>
-          <p>Groups matching lines, normalizes formats, and delivers a clean invoice package that saves your team and your broker from tedious rework.</p>
+          <h3>HTS, Qty &amp; MFG Pre-Checks</h3>
+          <p>Reviews HTS codes, quantities, weights/UOMs, manufacturer details, and origin info so key elements are lined up before broker handoff.</p>
         </div>
 
         <div class="card">
-          <h3>Early Gap &amp; Compliance Checks</h3>
-          <p>Spots missing weights, UOM discrepancies, origin gaps, and PGA/regulatory details ahead of time so shipments move smoothly.</p>
+          <h3>Gap Catching &amp; Supplier Follow-Up</h3>
+          <p>Flags missing specs or discrepancies early and can help reach out to exporters when needed, while keeping expectations realistic when overseas suppliers are slow to reply.</p>
         </div>
 
         <div class="card">
