@@ -67,6 +67,7 @@
     }
     .tab-group {
       display: inline-flex;
+      flex-wrap: wrap;
       background: #ffffff;
       border: 1px solid var(--border);
       border-radius: 999px;
@@ -215,6 +216,9 @@
         max-width: 100%;
         height: 60px;
       }
+      .tab-group {
+        border-radius: 16px;
+      }
       .hero {
         grid-template-columns: 1fr;
         padding: 24px;
@@ -237,15 +241,15 @@
     <div class="audience-switcher">
       <div class="tab-group" role="tablist" aria-label="Who Doc Mop Helps">
         <button type="button" role="tab" id="tab-brokers" class="tab-btn" aria-selected="true" aria-controls="panel-brokers">
-          Brokers and Entry Writers
+          Customs Brokers and Entry Writers
         </button>
         <button type="button" role="tab" id="tab-importers" class="tab-btn" aria-selected="false" aria-controls="panel-importers">
-          Importers
+          Importers and Individuals
         </button>
       </div>
     </div>
 
-    <!-- BROKERS AND ENTRY WRITERS VIEW -->
+    <!-- CUSTOMS BROKERS AND ENTRY WRITERS VIEW -->
     <div id="panel-brokers" class="tab-panel" role="tabpanel" aria-labelledby="tab-brokers">
       <section class="hero">
         <div>
@@ -264,7 +268,7 @@
       </section>
 
       <div class="features-header">
-        <h2>How Doc Mop Helps</h2>
+        <h2>How Doc Mop Helps Customs Brokers and Entry Writers</h2>
         <p>Practical document cleanup designed around real entry-writing workflows.</p>
       </div>
 
@@ -291,11 +295,11 @@
       </section>
     </div>
 
-    <!-- IMPORTERS VIEW -->
+    <!-- IMPORTERS AND INDIVIDUALS VIEW -->
     <div id="panel-importers" class="tab-panel" role="tabpanel" aria-labelledby="tab-importers" hidden>
       <section class="hero">
         <div>
-          <span class="eyebrow">Pre-Broker Packet Cleanup for Importers</span>
+          <span class="eyebrow">Pre-Broker Packet Cleanup for Importers &amp; Individuals</span>
           <h1>Cleaner Paperwork Before It Reaches Your Broker.</h1>
           <p>
             The Doc Mop Co. works as a hands-on document prep desk that cleans, formats, and prepares
@@ -310,7 +314,7 @@
       </section>
 
       <div class="features-header">
-        <h2>How Doc Mop Helps Importers</h2>
+        <h2>How Doc Mop Helps Importers and Individuals</h2>
         <p>Cleaner shipment paperwork before it reaches the customs entry desk.</p>
       </div>
 
